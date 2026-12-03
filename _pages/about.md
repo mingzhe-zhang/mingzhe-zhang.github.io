@@ -40,7 +40,6 @@ Click [here](../pages/cv) to see the up-to-date version of my CV.
 
 
 ## Research Interests
-I do research in Computer Architecture and Bigdata-oriented System, including:
 
 - Non-Volatile Memory,
 - Memory-Centric Architecture and system,
