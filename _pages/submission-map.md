@@ -8,7 +8,7 @@ author_profile: true
 
 [An alternative conference list with countdown. (in chinese)](https://ccfddl.github.io)
 
-<font size="4" color="grey">[Last Update: Nov-18-2026]</font>
+<font size="4" color="grey">[Last Update: Dec-11-2026]</font>
 
 <table align="center">
 	<tr>
@@ -165,7 +165,37 @@ author_profile: true
 		<td><a href="https://europar2016.inria.fr/" title="date: 2016-08-22..26, notify: 2016-04-24">2016-02-06<br>Grenoble, France</a></td>
 	</tr>
 	<tr>
-		<td rowspan="4"><b><i>Mar</i></b></td>
+		<td rowspan="5"><b><i>Mar</i></b></td>
+		<td>FAST<br>(spring)</td>
+		<td><a href="https://www.usenix.org/conference/fast28/call-for-papers" title="date: 2028-02-28..03-01, notify: 2027-06-03">2027-03-16(full)<br>Seattle, WA</a></td>
+		<td><a href="https://www.usenix.org/conference/fast27" title="date: 2027-02-23..25, notify: 2026-06-04">2026-03-17<br>Renton, WA</a></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>SC</td>
+		<td><a href="https://sc27.supercomputing.org/program/papers/" title="date: 2027-11-14..19, notify: 2027-07-01">2027-03-25(abstract)<br>2027-04-01(full)<br>Denver, CO</a></td>
+		<td><a href="https://sc26.supercomputing.org" title="date: 2026-11-15..20, notify: 2026-07-01"><nobr>2026-04-01(abstract)</nobr><br>2026-04-08(full)<br>Chicago, IL</a></td>
+		<td><a href="https://sc25.supercomputing.org" title="date: 2025-11-16..21, notify: 2025-06-27"><nobr>2025-04-07(abstract)</nobr><br>2025-04-14(full)<br>St. Louis, MO</a></td>
+		<td><a href="https://sc24.supercomputing.org" title="date: 2024-11-17..22, notify: 2024-06-14"><nobr>2024-03-26(abstract)</nobr><br>2024-04-02(full)<br>ATLANTA, GA</a></td>
+		<td><a href="https://sc23.supercomputing.org" title="date: 2023-11-12..17, notify: 2023-06-16"><nobr>2023-03-30(abstract)</nobr><br>2023-04-06(full)<br>Denver, CO</a></td>
+		<td><a href="https://sc22.supercomputing.org" title="date: 2022-11-13..18, notify: 2022-06-13"><nobr>2022-03-25(abstract)</nobr><br>2022-04-01(full)<br>Dallas, TX</a></td>
+		<td><a href="https://sc21.supercomputing.org" title="date: 2021-11-14..19, notify: 2021-06-21">2021-04-02(abstract)<br>2021-04-09(full)<br>St. Louis, MO</a></td>
+		<td><a href="https://sc20.supercomputing.org" title="date: 2020-11-15..20, notify: 2020-06-15">2020-03-31<br>Atlanta, GA</a></td>
+		<td><a href="https://sc19.supercomputing.org" title="date: 2019-11-17..22, notify: 2019-06-15">2019-04-10<br>Denver, CO</a></td>
+		<td><a href="https://sc18.supercomputing.org" title="date: 2018-11-11..16, notify: 2018-06-15">2018-03-28<br>Dallas, TX</a></td>
+		<td><a href="http://sc17.supercomputing.org" title="date: 2017-11-12..17, notify: 2017-06-15">2017-04-03<br>Denver, CO</a></td>
+		<td><a href="http://sc16.supercomputing.org" title="date: 2016-11-13..18, notify: 2016-06-15">2016-04-03<br>Salt Lake City, UT</a></td>
+	</tr>
+	<tr>
 		<td>ISLPED</td>
 		<td></td>
 		<td><a href="http://www.islped.org/2026/" title="date: 2026-08-05..07, notify: 2026-05-18">2026-03-02(abstract)<br>2026-03-09(full)<br>Chicago, US</a></td>
@@ -179,21 +209,6 @@ author_profile: true
 		<td><a href="http://www.islped.org/2018/" title="date: 2018-07-23..25, notify: 2018-05-07">2018-03-12<br>Belleve, WA</a></td>
 		<td><a href="http://www.islped.org/2017/" title="date: 2017-07-24..26, notify: 2017-05-03">2017-03-13<br>Taipei, Taiwan</a></td>
 		<td><a href="http://www.islped.org/2016/" title="date: 2016-08-08..10, notify: 2016-04-30">2016-03-06<br>San Francisco, CA</a></td>
-	</tr>
-	<tr>
-		<td>FAST<br>(spring)</td>
-		<td></td>
-		<td><a href="https://www.usenix.org/conference/fast27" title="date: 2027-02-23..25, notify: 2026-06-04">2026-03-17<br>Renton, WA</a></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td></td>
 	</tr>
 	<tr>
 		<td>SOSP</td>
@@ -226,22 +241,7 @@ author_profile: true
 		<td><a href="http://www.microarch.org/micro49/" title="date: 2016-10-15..19, notify: 2016-06-25">2016-04-10<br>Taipei, Taiwan</a></td>
 	</tr>
 	<tr>
-		<td rowspan="7"><b><i>Apr</i></b></td>
-		<td>SC</td>
-		<td></td>
-		<td><a href="https://sc26.supercomputing.org" title="date: 2026-11-15..20, notify: 2026-07-01"><nobr>2026-04-01(abstract)</nobr><br>2026-04-08(full)<br>Chicago, IL</a></td>
-		<td><a href="https://sc25.supercomputing.org" title="date: 2025-11-16..21, notify: 2025-06-27"><nobr>2025-04-07(abstract)</nobr><br>2025-04-14(full)<br>St. Louis, MO</a></td>
-		<td><a href="https://sc24.supercomputing.org" title="date: 2024-11-17..22, notify: 2024-06-14"><nobr>2024-03-26(abstract)</nobr><br>2024-04-02(full)<br>ATLANTA, GA</a></td>
-		<td><a href="https://sc23.supercomputing.org" title="date: 2023-11-12..17, notify: 2023-06-16"><nobr>2023-03-30(abstract)</nobr><br>2023-04-06(full)<br>Denver, CO</a></td>
-		<td><a href="https://sc22.supercomputing.org" title="date: 2022-11-13..18, notify: 2022-06-13"><nobr>2022-03-25(abstract)</nobr><br>2022-04-01(full)<br>Dallas, TX</a></td>
-		<td><a href="https://sc21.supercomputing.org" title="date: 2021-11-14..19, notify: 2021-06-21">2021-04-02(abstract)<br>2021-04-09(full)<br>St. Louis, MO</a></td>
-		<td><a href="https://sc20.supercomputing.org" title="date: 2020-11-15..20, notify: 2020-06-15">2020-03-31<br>Atlanta, GA</a></td>
-		<td><a href="https://sc19.supercomputing.org" title="date: 2019-11-17..22, notify: 2019-06-15">2019-04-10<br>Denver, CO</a></td>
-		<td><a href="https://sc18.supercomputing.org" title="date: 2018-11-11..16, notify: 2018-06-15">2018-03-28<br>Dallas, TX</a></td>
-		<td><a href="http://sc17.supercomputing.org" title="date: 2017-11-12..17, notify: 2017-06-15">2017-04-03<br>Denver, CO</a></td>
-		<td><a href="http://sc16.supercomputing.org" title="date: 2016-11-13..18, notify: 2016-06-15">2016-04-03<br>Salt Lake City, UT</a></td>
-	</tr>
-	<tr>
+		<td rowspan="6"><b><i>Apr</i></b></td>
 		<td>ICCAD</td>
 		<td></td>
 		<td><a href="https://iccad.com/2026" title="date: 2026-11-08..12, notify: 2026-06-08">2026-04-07(abstract)<br>2026-04-14(full)<br>San Jose, CA</a></td>
@@ -502,6 +502,21 @@ author_profile: true
 	</tr>
 	<tr>
 		<td rowspan="5"><b><i>Sep</i></b></td>
+		<td>FAST<br>(fall)</td>
+		<td><a href="https://www.usenix.org/conference/fast28/call-for-papers" title="date: 2028-02-28..03-01, notify: 2027-12-07">2027-09-07(full)<br>Seattle, WA</a></td>
+		<td><a href="https://www.usenix.org/conference/fast27" title="date: 2027-02-23..25, notify: 2026-12-08">2026-09-15<br>Renton, WA</a></td>
+		<td><a href="https://www.usenix.org/conference/fast26" title="date: 2026-02-24..26, notify: 2025-12-08">2025-09-16<br>Santa Clara, CA</a></td>
+		<td><a href="https://www.usenix.org/conference/fast25" title="date: 2025-02-25..27, notify: ">2024-09-17<br>Santa Clara, CA</a></td>
+		<td><a href="https://www.usenix.org/conference/fast24" title="date: 2024-02-27..29, notify: 2023-12-08">2023-09-21<br>Santa Clara, CA</a></td>
+		<td><a href="https://www.usenix.org/conference/fast23" title="date: 2023-02-20..23, notify: 2022-12-09">2022-09-22<br>Santa Clara, CA</a></td>
+		<td><a href="https://www.usenix.org/conference/fast22" title="date: 2022-02-21..24, notify: 2021-12-10">2021-09-23<br>Santa Clara, CA</a></td>
+		<td><a href="https://www.usenix.org/conference/fast21" title="date: 2021-02-22..25, notify: 2020-12-11">2020-09-24<br>Santa Clara, CA</a></td>
+		<td><a href="https://www.usenix.org/conference/fast20" title="date: 2020-02-24..27, notify: 2019-12-11">2019-09-26<br>Santa Clara, CA</a></td>
+		<td><a href="https://www.usenix.org/conference/fast19" title="date: 2019-02-25..28, notify: 2018-12-11">2018-09-26<br>Boston, MA</a></td>
+		<td><a href="https://www.usenix.org/conference/fast18" title="date: 2018-02-12..15, notify: 2017-12-11">2017-09-18<br>Oakland, CA</a></td>
+		<td><a href="https://www.usenix.org/conference/fast17" title="date: 2017-02-27..2, notify: 2016-12-12">2016-09-27<br>Santa Clara, CA</a></td>
+	</tr>
+	<tr>
 		<td>ASPLOS<br>(summer)</td>
 		<td></td>
 		<td><a href="https://www.asplos-conference.org/asplos2026/call-for-papers-asplos27/" title="date: 2027-03-, notify: 2026-12-21">2026-09-09(full)<br>Crete, Greece</a></td>
@@ -545,21 +560,6 @@ author_profile: true
 		<td><a href="http://www.date-conference.com/date19/" title="date: 2019-03-25..29, notify: 2018-11-08">2018-09-09<br>Florence, Italy</a></td>
 		<td><a href="https://www.date-conference.com/date18/" title="date: 2018-03-19..23, notify: 2017-11-10">2017-09-10<br>Dresden, Germany</a></td>
 		<td><a href="http://www.date-conference.com/date2017" title="date: 2017-03-27..31, notify: 2016-11-11">2016-09-11<br>Lausanne, Switzerland</a></td>
-	</tr>
-	<tr>
-		<td>FAST<br>(fall)</td>
-		<td></td>
-		<td><a href="https://www.usenix.org/conference/fast27" title="date: 2027-02-23..25, notify: 2026-12-08">2026-09-15<br>Renton, WA</a></td>
-		<td><a href="https://www.usenix.org/conference/fast26" title="date: 2026-02-24..26, notify: 2025-12-08">2025-09-16<br>Santa Clara, CA</a></td>
-		<td><a href="https://www.usenix.org/conference/fast25" title="date: 2025-02-25..27, notify: ">2024-09-17<br>Santa Clara, CA</a></td>
-		<td><a href="https://www.usenix.org/conference/fast24" title="date: 2024-02-27..29, notify: 2023-12-08">2023-09-21<br>Santa Clara, CA</a></td>
-		<td><a href="https://www.usenix.org/conference/fast23" title="date: 2023-02-20..23, notify: 2022-12-09">2022-09-22<br>Santa Clara, CA</a></td>
-		<td><a href="https://www.usenix.org/conference/fast22" title="date: 2022-02-21..24, notify: 2021-12-10">2021-09-23<br>Santa Clara, CA</a></td>
-		<td><a href="https://www.usenix.org/conference/fast21" title="date: 2021-02-22..25, notify: 2020-12-11">2020-09-24<br>Santa Clara, CA</a></td>
-		<td><a href="https://www.usenix.org/conference/fast20" title="date: 2020-02-24..27, notify: 2019-12-11">2019-09-26<br>Santa Clara, CA</a></td>
-		<td><a href="https://www.usenix.org/conference/fast19" title="date: 2019-02-25..28, notify: 2018-12-11">2018-09-26<br>Boston, MA</a></td>
-		<td><a href="https://www.usenix.org/conference/fast18" title="date: 2018-02-12..15, notify: 2017-12-11">2017-09-18<br>Oakland, CA</a></td>
-		<td><a href="https://www.usenix.org/conference/fast17" title="date: 2017-02-27..2, notify: 2016-12-12">2016-09-27<br>Santa Clara, CA</a></td>
 	</tr>
 	<tr>
 		<td>EuroSys<br>(fall)</td>
